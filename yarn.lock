@@ -4283,10 +4283,10 @@ vue-eslint-parser@^10.4.0, "vue-eslint-parser@^9.0.0 || ^10.0.0":
     esquery "^1.6.0"
     semver "^7.6.3"
 
-vue-router@^5.7.1:
-  version "5.7.1"
-  resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-5.7.1.tgz#d11b7269eea731fb3d503692669a01e94697a5b3"
-  integrity sha512-D1kuSYLISxtBVeS+DZUqImvmuNHJdzI8vUCvfbKb5OhzHxmthYyM8ETDTMoHNhKUukUuNlY14nezAsJcDRAnyA==
+vue-router@^5.7.5:
+  version "5.7.5"
+  resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-5.7.5.tgz#186cb537b6cc0f1921c898acebf594acec4a9e2f"
+  integrity sha512-2YSXFB/NjIGlWH47gca4tnNlxDWJkK7pcFRvHZMCCiBY3oVWQ4Yk6l2DtP22Bw8Qy5ZPVgYS4+04TaOTPsWiVQ==
   dependencies:
     "@vue-macros/common" "^3.1.4"
     "@vue/devtools-api" "^8.2.1"

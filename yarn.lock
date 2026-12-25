@@ -354,12 +354,12 @@
   resolved "https://registry.yarnpkg.com/@one-ini/wasm/-/wasm-0.1.1.tgz#6013659736c9dbfccc96e8a9c2b3de317df39323"
   integrity sha512-XuySG1E38YScSJoMlqovLru4KTUNSjgVTIjyh7qMX6aNN5HY5Ct5LhRJdxO79JtTzKfzV/bnWpz+zquYrISsvw==
 
-"@oruga-ui/oruga-next@0.14.7":
-  version "0.14.7"
-  resolved "https://registry.yarnpkg.com/@oruga-ui/oruga-next/-/oruga-next-0.14.7.tgz#cda525bb3fa36ea81480c160515e81f099af148b"
-  integrity sha512-CfRvpTuBIbbzsaWBF6qkTm2Sugt/X5MnvODjNWhxZFuKlhmxSXf0H+09RjBhe4tAn9egU5265BdzgHt3m6E0Lg==
+"@oruga-ui/oruga-next@0.14.8":
+  version "0.14.8"
+  resolved "https://registry.yarnpkg.com/@oruga-ui/oruga-next/-/oruga-next-0.14.8.tgz#b1ab5cf680d9b7a10252aa4fc48e96cd3f0f389b"
+  integrity sha512-lRUcEcmCf6JkWPkR/1t/YEi3h2QFfKZlmF8bWJM9WUWaeZzBPsxp0XW9NHjs5yAKME7+CG0qhyY3TgDcQE4C+g==
   dependencies:
-    vue-component-type-helpers "^3.3.13"
+    vue-component-type-helpers "^3.4.4"
 
 "@oruga-ui/theme-bulma@^0.10.2":
   version "0.10.2"
@@ -4256,10 +4256,10 @@ vue-component-type-helpers@^2.0.0:
   resolved "https://registry.yarnpkg.com/vue-component-type-helpers/-/vue-component-type-helpers-2.2.12.tgz#5014787aad185a22f460ad469cc51f14524308bc"
   integrity sha512-YbGqHZ5/eW4SnkPNR44mKVc6ZKQoRs/Rux1sxC6rdwXb4qpbOSYfDr9DsTHolOTGmIKgM9j141mZbBeg05R1pw==
 
-vue-component-type-helpers@^3.3.13:
-  version "3.3.14"
-  resolved "https://registry.yarnpkg.com/vue-component-type-helpers/-/vue-component-type-helpers-3.3.14.tgz#2cae80380617266696a33ffd8455455486894090"
-  integrity sha512-Pq3+OnbCiPCHk0R7KSZrx+j/XXaUn2kSQ1epxq60w8CPbByLjC1EJgV51n4WY851sTXUVzsNMuitywdkdVyKjA==
+vue-component-type-helpers@^3.4.4:
+  version "3.4.4"
+  resolved "https://registry.yarnpkg.com/vue-component-type-helpers/-/vue-component-type-helpers-3.4.4.tgz#17d225561fcfc21f29bb17fdb47050b59bd3c247"
+  integrity sha512-+UnAbTiMIaUl9WftpaJo9AcoZFinI6WDFH095S/CaSlbcP/fuPtKWEfk3V62CiK07m/hz5ZwT+5GA2cn95Yn7g==
 
 vue-eslint-parser@^10.4.0, "vue-eslint-parser@^9.0.0 || ^10.0.0":
   version "10.4.0"
